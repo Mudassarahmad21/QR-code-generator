@@ -1,0 +1,97 @@
+/* --- General Reset --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* --- Body Styling --- */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+}
+
+/* --- Container --- */
+.container {
+  background: #ffffff;
+  padding: 2.5rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 350px;
+}
+
+/* --- Heading --- */
+.container h1 {
+  color: #333;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+/* --- Input Field --- */
+#input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+#input:focus {
+  border-color: #6c63ff;
+}
+
+/* --- Generate Button --- */
+#qr-gen-btn {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 12px;
+  background-color: #6c63ff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#qr-gen-btn:hover {
+  background-color: #574bdb;
+}
+
+/* --- Generated Image --- */
+#generated-img {
+  display: none; /* hidden until generated */
+  margin-top: 1.5rem;
+  width: 200px;
+  height: 200px;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  padding: 10px;
+  object-fit: contain;
+  background-color: #f9f9f9;
+}
+
+/* --- Optional: Animation when QR appears --- */
+#generated-img.show {
+  display: block;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
